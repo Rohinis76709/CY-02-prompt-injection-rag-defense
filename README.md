@@ -2,6 +2,8 @@
 
 A RAG question-answering system hardened against direct and indirect prompt injection.
 
+**[Live demo](https://cy-02-prompt-injection-rag-defense-wwdanevq2cdgdsuqzr6bl7.streamlit.app/)** on Streamlit Community Cloud
+
 > **Attribution:** this project is based on [Atyab124/End-to-End-RAG-Pipeline](https://github.com/Atyab124/End-to-End-RAG-Pipeline)
 > (MIT License), which provides the RAG pipeline, storage, evaluation and original web UI.
 > CY-02 adds the injection defenses, their tests and the `streamlit_app.py` demo.
