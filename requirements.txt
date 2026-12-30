@@ -1,0 +1,4 @@
+# Everything streamlit_app.py needs. Streamlit Community Cloud installs this file.
+# For the full local pipeline (Ollama, FAISS, OCR), install requirements-full.txt.
+streamlit>=1.50.0
+scikit-learn>=1.3.0

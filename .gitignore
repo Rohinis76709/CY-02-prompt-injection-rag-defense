@@ -1,0 +1,18 @@
+/env
+temp.ipynb
+__pycache__/
+faiss_index_metadata.pkl
+faiss_index.bin
+metrics.db
+rag_system.log
+vector_store.db
+security_events.log
+
+# Secrets, logs and local environments
+.env
+.env.*
+.streamlit/secrets.toml
+*.log
+.venv/
+venv/
+.pytest_cache/
